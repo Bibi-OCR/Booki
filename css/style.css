@@ -1,0 +1,474 @@
+/****** General ***********/
+* {
+    font-family: 'Raleway', sans-serif; /* Définit la police de caractères pour tous les éléments */
+}
+
+:root {
+    --main-color: #0065FC; /* Couleur principale */
+    --main-bg-color: #F2F2F2; /* Couleur de fond principale */
+    --filter-bg-color: #DEEBFF; /* Couleur de fond pour les filtres */
+}
+
+/********* main *********/
+body {
+    margin-left: auto; /* Supprime les marges par défaut */
+    margin-right: auto; /* Supprime les marges par défaut */
+    max-width: 1440px; /* Largeur maximale */
+    min-width: 1024px; /* Largeur minimale */
+}
+
+.main-container {
+    width: 100%; /* Largeur du conteneur */
+    padding: 0 50px; /* Ajoute un espacement interne */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur et la hauteur */
+    margin: 0 auto;
+}
+
+a {
+    color: inherit; /* Hérite de la couleur du parent */
+    text-decoration: none; /* Supprime la décoration du texte */
+}
+/******* header *******/
+header {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    justify-content: space-between; /* Espace les éléments horizontalement */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur et la hauteur */
+    align-items: start; /* Aligne les éléments au début */
+    padding-top: 20px; /* Ajoute un espacement en haut */
+    margin: 0; /* Supprime les marges par défaut */
+}
+
+header img {
+    width: 61px; /* Largeur de l'image */
+    height: 19px; /* Hauteur de l'image */
+}
+
+nav ul {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    list-style-type: none; /* Supprime les puces de la liste */
+    padding: 0; /* Supprime le padding par défaut */
+    margin: 0; /* Supprime les marges par défaut */
+}
+
+nav ul li {
+    margin-left: 30px; /* Ajoute une marge à gauche pour chaque élément de la liste */
+}
+
+nav ul li a {
+    padding: 17px 0; /* Ajoute un espacement vertical */
+    border-top: 2px solid transparent; /* Ajoute une bordure transparente en haut */
+}
+
+nav ul li a:hover {
+    color: var(--main-color); /* Change la couleur au survol */
+    border-top: 2px solid var(--main-color); /* Change la bordure au survol */
+}
+/*********search-bar *********/
+.rechercher-container {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    align-items: center; /* Centre les éléments verticalement */
+    width: 400px; /* Largeur du conteneur */
+    height: 49px; /* Hauteur du conteneur */
+    border: 1px; /* Ajoute une bordure */
+    border-radius: 15px; /* Arrondit les coins */
+    background-color: #f2f2f2; /* Couleur de fond */
+    overflow: hidden; /* Cache le contenu débordant */
+    margin-bottom: 30px; /* Ajoute une marge en bas */
+}
+
+.rechercher-container input[type='text'] {
+    flex: 1; /* Prend tout l'espace disponible */
+    border: none; /* Supprime la bordure */
+    outline: none; /* Supprime le contour */
+    font-weight: 700; /* Met le texte en gras */
+    font-size: 18px;
+    padding: 12px 5px; /* Ajoute un espacement interne */
+    color: #000; /* Couleur du texte */
+    text-align: center; /* Centre le texte */
+    font-weight: bold; /* Met le texte en gras */
+}
+
+.rechercher-container button {
+    width: 150px; /* Largeur du bouton */
+    height: 49px; /* Hauteur du bouton */
+    background-color: #0065fc; /* Couleur de fond */
+    color: #fff; /* Couleur du texte */
+    font-weight: 700; /* Met le texte en gras */
+    font-size: 18px;
+    border: none; /* Supprime la bordure */
+    outline: none; /* Supprime le contour */
+    cursor: pointer; /* Change le curseur au survol */
+}
+
+.fa-solid.fa-location-dot {
+    margin: 0 10px; /* Ajoute une marge horizontale */
+    color: #000; /* Couleur de l'icône */
+    padding: 5px; /* Ajoute un espacement interne */
+}
+/**********filters-section-icon*************/
+.filtres-container {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    list-style-type: none; /* Supprime les puces de la liste */
+    padding: 0; /* Supprime le padding par défaut */
+    gap: 10px; /* Ajoute un espace entre les éléments */
+}
+
+.filtres-titre {
+    font-family: Raleway; /* Définit la police de caractères */
+    width: 54px; /* Largeur du titre */
+    height: 21px; /* Hauteur du titre */
+    gap: 0px; /* Espacement entre les éléments */
+    font-size: 18px; /* Taille de la police */
+    font-weight: 700; /* Poids de la police */
+    line-height: 21.13px; /* Hauteur de ligne */
+    text-align: center; /* Centre le texte */
+    text-decoration: none; /* Supprime la décoration du texte */
+    color: #000; /* Couleur du texte */
+}
+
+.filtres .filtre-element {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+}
+
+.filtres button {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    align-items: center; /* Centre les éléments verticalement */
+    justify-content: center; /* Centre les éléments horizontalement */
+    background-color: white; /* Couleur de fond */
+    border: 2px solid #D9D9D9; /* Ajoute une bordure */
+    border-radius: 25px; /* Arrondit les coins */
+    padding: 4px 19px; /* Ajoute un espacement interne */
+    gap: 10px; /* Ajoute un espace entre les éléments */
+    font-size: 16px; /* Taille de la police */
+    font-weight: bold; /* Poids de la police */
+    color: #333; /* Couleur du texte */
+}
+
+.filtres button:hover {
+    background-color: var(--filter-bg-color); /* Change la couleur de fond au survol */
+}
+
+.filtres i {
+    width: 22px; /* Largeur de l'icône */
+    color: #0065FC; /* Couleur de l'icône */
+}
+
+.filtres button span.texte-bordure {
+    font-size: 17px; /* Taille de la police */
+}
+/** info-section **/
+.info-section {
+    margin-top: 35px; /* Ajoute une marge en haut */
+    margin-bottom: 35px; /* Ajoute une marge en bas */
+}
+
+.info {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    align-items: center; /* Centre les éléments verticalement */
+    height: 19px; /* Hauteur du conteneur */
+    gap: 10px; /* Ajoute un espace entre les éléments */
+}
+
+.info .fa-info {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    justify-content: center; /* Centre les éléments horizontalement */
+    align-items: center; /* Centre les éléments verticalement */
+    color: #0065FC; /* Couleur de l'icône */
+    border: 1px solid #d9d9d9; /* Ajoute une bordure */
+    width: 24px; /* Largeur de l'icône */
+    height: 24px; /* Hauteur de l'icône */
+    font-size: 81%; /* Taille de la police */
+    border-radius: 50%; /* Arrondit les coins */
+}
+
+.info p {
+    font-size: 16px; /* Taille de la police */
+    color: rgb(59, 59, 59); /* Couleur du texte */
+}
+
+/****** Card Hebergements ***********/
+.section-title {
+    margin-top: 10px; /* Supprime les marges par défaut */
+    font-size: 22px; /* Taille de la police */
+}
+
+h3.section-title {
+    margin-top: 20px; /* Ajoute une marge en haut */
+    
+}
+
+.card {
+    background-color: white; /* Couleur de fond */
+    border-radius: 20px; /* Arrondit les coins */
+    padding: 5px; /* Ajoute un espacement interne */
+    filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 0.1)); /* Ajoute une ombre */
+}
+
+.card img {
+    object-fit: cover; /* Ajuste l'image pour couvrir le conteneur */
+}
+
+.card-title {
+    font-size: 14px; /* Taille de la police */
+}
+
+.euro {
+    font-weight: 700; /* Poids de la police */
+}
+
+.neutral-star {
+    color: var(--main-bg-color)!important;
+}
+
+/****** Hebergements And Populaires ***********/
+.hebergements-and-populaires {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    justify-content: space-between; /* Espace les éléments horizontalement */
+}
+
+.hebergements-and-populaires section {
+    background-color: var(--main-bg-color); /* Couleur de fond */
+    border-radius: 20px; /* Arrondit les coins */
+    padding: 30px; /* Ajoute un espacement interne */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur et la hauteur */
+}
+
+
+.hebergements {
+    width: 66%; /* Largeur du conteneur */
+   
+}
+
+.populaires {
+    width: 30%; /* Largeur du conteneur */
+}
+
+/****** Hebergements ***********/
+.hebergements .cards {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    flex-wrap: wrap; /* Permet le retour à la ligne */
+    justify-content: space-around; /* Espace les éléments horizontalement */
+    gap: 1.2vw; /* Ajoute un espace entre les éléments */
+}
+
+.hebergements img {
+    width: 250.33px; /* Largeur de l'image */
+    height: 124px; /* Hauteur de l'image */
+    gap: 0px; /* Espacement entre les éléments */
+    border-radius: 20px 20px 0px 0px; /* Arrondit les coins */
+    border: 5px; /* Ajoute une bordure */
+}
+
+.hebergements .card-content {
+    padding: 0 5px 5px 10px; /* Ajoute un espacement interne */
+}
+
+.hebergements i {
+    color: var(--main-color); /* Couleur de l'icône */
+}
+
+.hebergements h2 {
+   
+    margin-bottom: 50px; /* Ajoute une marge en bas */
+}
+
+/****** Populaires ***********/
+.populaires {
+    width: 32%; /* Largeur du conteneur */
+}
+
+
+
+
+.populaires-title {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    justify-content: space-between; /* Espace les éléments horizontalement */
+    align-items: center; /* Centre les éléments verticalement */
+}
+
+.populaires-cards .card {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    margin-top: 33px; /* Ajoute une marge en haut */
+}
+
+.populaires-cards img {
+    width: 33%; /* Largeur de l'image */
+    height: 150px; /* Hauteur de l'image */
+    border-top-left-radius: 20px; /* Arrondit les coins en haut à gauche */
+    border-bottom-left-radius: 20px; /* Arrondit les coins en bas à gauche */
+}
+
+.populaires-cards .card-content {
+    width: 100%; /* Largeur du contenu */
+    padding-left: 15px; /* Ajoute un espacement interne à gauche */
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    flex-direction: column; /* Aligne les éléments en colonne */
+    justify-content: space-between; /* Espace les éléments verticalement */
+
+}
+
+.populaires-cards .card-title {
+    margin-top: 10px; /* Ajoute une marge en haut */
+    margin-bottom: 4px; /* Ajoute une marge en bas */
+}
+
+.populaires-cards .card-subtitle {
+    margin: 0; /* Supprime les marges par défaut */
+}
+
+.populaires-cards .card-rating {
+    margin-bottom: 5px; /* Ajoute une marge en bas */
+    color: #0065FC; /* Couleur du texte */
+}
+
+.populaires i {
+    color: var(--main-color); /* Couleur de l'icône */
+}
+/*******Activités card*********/
+.activites-section {
+    margin-bottom: 35px; /* Ajoute une marge en bas */
+    padding: 30px; /* Ajoute un espacement interne */
+}
+
+.activites-section h2 {
+    font-size: 22px; /* Taille de la police */
+    margin-bottom: 30px; /* Ajoute une marge */
+}
+
+.activites-list {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    gap: 30px; /* Ajoute un espace entre les éléments */
+}
+
+.activites-card {
+    width: 30%; /* Largeur du conteneur */
+}
+
+.activites-card article {
+    background-color: #ffffff; /* Couleur de fond */
+    border-radius: 20px; /* Arrondit les coins */
+    box-shadow: 5px 5px 15px #DADADA; /* Ajoute une ombre */
+}
+
+.activites-card img {
+    width: 100%; /* Largeur de l'image */
+    height: 380px; /* Hauteur de l'image */
+    object-fit: cover; /* Ajuste l'image pour couvrir le conteneur */
+    border-radius: 20px 20px 0px 0px; /* Arrondit les coins */
+}
+
+.activites-card h3 {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    justify-content: center; /* Centre les éléments horizontalement */
+    flex-direction: column; /* Aligne les éléments en colonne */
+    font-size: 16px; /* Taille de la police */
+    padding: 30px; /* Ajoute un espacement interne */
+    gap: 10px; /* Ajoute un espace entre les éléments */
+    margin: 0px; /* Supprime les marges par défaut */
+}
+/********footer***********/
+.footer {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    flex-direction: row; /* Aligne les éléments en ligne */
+    justify-content: space-between; /* Espace les éléments horizontalement */
+    align-items: flex-start; /* Aligne les éléments au début */
+    gap: 30px; /* Ajoute un espace entre les éléments */
+    padding: 15px; /* Ajoute un espacement interne */
+    background-color: #f4f4f4; /* Couleur de fond */
+    margin-top: 20px; /* Ajoute une marge en haut */
+}
+
+.footer-menu {
+    width: 263px; /* Largeur du conteneur */
+}
+
+.footer-menu h4 {
+    margin-bottom: 15px; /* Ajoute une marge en bas */
+    font-size: 18px; /* Taille de la police */
+    color: #333; /* Couleur du texte */
+}
+
+.footer-menu ul {
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    flex-direction: column; /* Aligne les éléments en colonne */
+    gap: 10px; /* Ajoute un espace entre les éléments */
+    list-style: none; /* Supprime les puces de la liste */
+    padding: 0; /* Supprime le padding par défaut */
+}
+
+.footer-menu li {
+    margin-top: 0; /* Supprime la marge en haut */
+    font-size: 16px; /* Taille de la police */
+}
+
+.footer-menu a {
+    text-decoration: none; /* Supprime la décoration du texte */
+    color: #555; /* Couleur du texte */
+}
+@media (width:2560px) {
+
+    .main-container {
+        width: 100%; /* Largeur du conteneur */
+        max-width: 2560px; /* Largeur maximale */
+        padding: 0 250px; /* Ajoute un espacement interne */
+        box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur et la hauteur */
+        margin:auto; /* Centre le conteneur */
+    }
+
+
+    .hebergements .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Crée 3 colonnes de taille égale */
+        gap: 0.8vw; /* Maintenir l'écart entre les cartes */
+    }
+
+    .hebergements img {
+        width: 100%; /* L'image occupe toute la largeur de la colonne */
+        object-fit: cover; /* Pour que l'image occupe bien la colonne sans déformation */
+    }
+}
+
+/* Jusqu'à 1439px : Ajustements pour les petits écrans */
+@media (max-width: 1439px) {   
+    
+    .main-container {
+    width: 100%; /* Largeur du conteneur */
+    max-width: 1439px; /* Largeur maximale */
+    padding: 0 50px; /* Ajoute un espacement interne */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur et la hauteur */
+}
+    .hebergements .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Crée 3 colonnes de taille égale */
+        gap: 0.8vw; /* Maintenir l'écart entre les cartes */
+    }
+
+    .hebergements img {
+        width: 100%; /* L'image occupe toute la largeur de la colonne */
+        object-fit: cover; /* Pour que l'image occupe bien la colonne sans déformation */
+    }
+}
+
+/* À partir de 1279px et jusqu'à 1439px, on applique les mêmes règles que pour les écrans plus larges */
+@media (max-width: 1279px) {  
+    
+    
+    .main-container {
+    width: 100%; /* Largeur du conteneur */
+    max-width: 1279px; /* Largeur maximale */
+    padding: 0 50px; /* Ajoute un espacement interne */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur et la hauteur */
+}
+    .hebergements .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Crée 3 colonnes de taille égale */
+        gap: 0.8vw; /* Maintenir l'écart entre les cartes */
+    }
+
+    .hebergements img {
+        width: 100%; /* L'image occupe toute la largeur de la colonne */
+        object-fit: cover; /* Pour que l'image occupe bien la colonne sans déformation */
+    }
+}
+
+
